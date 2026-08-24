@@ -1,0 +1,8 @@
+{
+    "name": "student-management/hybrid-cloud-app",
+    "description": "Hybrid Cloud Student Management System using PHP, RDS, and S3",
+    "require": {
+        "php": ">=8.0",
+        "aws/aws-sdk-php": "^3.300"
+    }
+}
